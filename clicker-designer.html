@@ -1,1 +1,149 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T Designs 3D | Clicker Designer</title><style>body{margin:0;background:#101319;color:#f3f6fa;font:16px system-ui}header{padding:12px 5%;background:#171e28}header img{width:180px;background:white}main{max-width:850px;margin:50px auto;padding:24px}section{padding:25px;background:#1b2432;border:1px solid #354153;border-radius:15px}a{color:#80baff}</style></head><body><header><a href="index.html"><img src="assets/t-designs-3d-logo.webp" alt="T Designs 3D"></a></header><main><section><h1>Custom Clicker</h1><p>This is the clicker model page in the T Designs 3D catalogue. Add the interactive generator here when its production-ready version is available.</p><p><a href="index.html#models">← Back to models</a></p></section></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clicker Designer | T Designs 3D</title>
+<style>
+:root{--bg:#111318;--panel:#1b1f27;--panel2:#222833;--line:#343c49;--text:#eef2f7;--muted:#9ba6b5;--accent:#78a9ff;--green:#70d6a4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,Segoe UI,Arial}
+header{height:58px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 18px;gap:16px;background:#151920;position:sticky;top:0;z-index:5}
+.brand{font-weight:750;letter-spacing:.2px;font-size:16px}.tag{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:3px 7px;border-radius:20px}
+.top-actions{margin-left:auto;display:flex;gap:8px}button,.filebtn,select,input{font:inherit}button,.filebtn{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:8px;cursor:pointer}button:hover,.filebtn:hover{border-color:var(--accent)}button.primary{background:#376ac0;border-color:#4b83e2}button:disabled{opacity:.45;cursor:not-allowed}
+main{display:grid;grid-template-columns:285px minmax(360px,1fr) 300px;min-height:calc(100vh - 58px)}
+aside{background:var(--panel);padding:14px;overflow:auto;max-height:calc(100vh - 58px);border-right:1px solid var(--line)}aside.right{border-right:0;border-left:1px solid var(--line)}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#b8c4d4;margin:6px 0 12px}
+section{padding:0 0 15px;margin:0 0 15px;border-bottom:1px solid var(--line)}
+label{display:block;color:#c7d0dc;font-size:12px;margin:9px 0 5px}
+input[type=text],input[type=number],select,textarea{width:100%;background:#11151b;color:var(--text);border:1px solid var(--line);border-radius:7px;padding:8px}
+input[type=range]{width:100%;accent-color:var(--accent)}input[type=color]{width:100%;height:34px;background:#11151b;border:1px solid var(--line);border-radius:7px;padding:3px}
+.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}.small{font-size:11px;color:var(--muted)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.workspace{position:relative;display:flex;flex-direction:column;min-width:0}.toolbar{height:48px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 14px;gap:8px;background:#171b22}.toolbar span{color:var(--muted);font-size:12px}.viewport{position:relative;flex:1;min-height:520px;background:radial-gradient(ellipse at 50% 42%,#293343 0,#171c25 52%,#12151b 100%);overflow:hidden}
+#view{width:100%;height:100%;display:block}.hud{position:absolute;left:14px;bottom:14px;background:#111923cc;border:1px solid var(--line);padding:9px 11px;border-radius:8px;color:var(--muted);font-size:11px}
+.status{position:absolute;top:14px;left:14px;background:#111923cc;border:1px solid var(--line);padding:7px 10px;border-radius:8px;font-size:11px;color:var(--green)}
+.tabs{display:flex;gap:5px;flex-wrap:wrap}.tabs button{font-size:12px;padding:6px 8px}.tabs button.active{background:#315c9f;border-color:#5e91e6}
+.assetgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}.asset{border:1px solid var(--line);border-radius:7px;padding:8px 2px;text-align:center;cursor:pointer;background:#141920;font-size:19px}.asset:hover{border-color:var(--accent)}.asset small{display:block;font-size:9px;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:12px 0}.check{display:flex;align-items:center;gap:8px;font-size:12px;color:#c7d0dc}.check input{accent-color:var(--accent)}
+footer{padding:10px 14px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);display:flex;justify-content:space-between}
+#fileImage,#fileSvg,#fileModel,#fontFile{display:none}.notice{font-size:11px;color:#e7c98a;background:#30291a;padding:9px;border-radius:7px;margin-top:8px}
+@media(max-width:1000px){main{grid-template-columns:250px 1fr}.right{grid-column:1/-1;max-height:none!important;border-left:0!important;border-top:1px solid var(--line)}}
+@media(max-width:700px){main{display:flex;flex-direction:column}aside{max-height:none;border-right:0;border-bottom:1px solid var(--line)}.viewport{min-height:420px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html" style="color:inherit;text-decoration:none">T DESIGNS 3D · Clicker Designer</a><span class="tag">BROWSER WORKSPACE</span><span class="small">IDEAS / DESIGN / PRINT / REALITY</span><div class="top-actions"><button id="reset">Reset</button><button class="primary" id="exportStl">Export STL</button></div></header>
+<main>
+<aside>
+<section><h2>01 · Base & mechanics</h2>
+<label>Base shape</label><select id="shape"><option value="round">Round</option><option value="square">Square</option><option value="rounded">Rounded square</option><option value="hex">Hexagon</option><option value="oct">Octagon</option><option value="pill">Pill</option><option value="custom">Custom preview</option></select>
+<div class="grid2"><div><label>Width (mm)</label><input id="width" type="number" min="12" max="80" value="38"></div><div><label>Depth (mm)</label><input id="depth" type="number" min="12" max="80" value="38"></div></div>
+<div class="grid2"><div><label>Body height (mm)</label><input id="bodyH" type="number" min="3" max="20" value="6"></div><div><label>Cap height (mm)</label><input id="capH" type="number" min="1" max="10" value="2"></div></div>
+<label>Edge chamfer <span id="chamferVal">0.8</span> mm</label><input id="chamfer" type="range" min="0" max="2" step=".1" value=".8">
+<label>Switch type</label><select id="switch"><option>Cherry MX</option><option>MX low profile (preview only)</option><option>Custom switch (preview only)</option></select>
+<div class="grid2"><div><label>Pocket clearance (mm)</label><input id="clearance" type="number" step=".05" value=".20"></div><div><label>Stem clearance (mm)</label><input id="stem" type="number" step=".05" value=".15"></div></div>
+<label class="check"><input type="checkbox" id="fitTest"> Generate fit-test preview mode</label>
+</section>
+<section><h2>02 · Top design</h2>
+<div class="tabs"><button class="active" data-tab="text">Text</button><button data-tab="image">Image</button><button data-tab="icons">Icons</button><button data-tab="svg">SVG</button></div>
+<div id="tab-text"><label>Text / letters</label><input id="designText" type="text" value="CLICK" maxlength="18"><label>Font</label><select id="font"><option>Arial</option><option>Georgia</option><option>Impact</option><option>Courier New</option><option>Trebuchet MS</option><option>Verdana</option><option>Times New Roman</option></select><label>Text size <span id="textSizeVal">12</span> mm</label><input id="textSize" type="range" min="5" max="28" value="12"><label class="check"><input id="bold" type="checkbox" checked> Bold</label></div>
+<div id="tab-image" hidden><label>Upload PNG / JPG</label><label class="filebtn" for="fileImage">Choose image</label><input id="fileImage" type="file" accept="image/png,image/jpeg,image/webp"><div class="small" id="imageName">No image selected</div><label>Image scale</label><input id="imageScale" type="range" min=".3" max="1.5" step=".05" value="1"></div>
+<div id="tab-icons" hidden><label>Quick icon library</label><input id="iconSearch" type="text" placeholder="Search symbols…"><div class="assetgrid" id="icons"></div></div>
+<div id="tab-svg" hidden><label>Import SVG artwork</label><label class="filebtn" for="fileSvg">Choose SVG file</label><input id="fileSvg" type="file" accept=".svg,image/svg+xml"><div class="small" id="svgName">No SVG selected</div></div>
+<hr><div class="grid2"><div><label>Top colour</label><input id="topColor" type="color" value="#5b9cff"></div><div><label>Raised detail</label><input id="detailColor" type="color" value="#f5f7fb"></div></div>
+<label>Raised detail height <span id="raiseVal">0.8</span> mm</label><input id="raise" type="range" min="0" max="3" step=".1" value=".8">
+</section>
+<section><h2>03 · Colour & filament</h2>
+<div class="grid2"><div><label>Body colour</label><input id="bodyColor" type="color" value="#303744"></div><div><label>Cap colour</label><input id="capColor" type="color" value="#5b9cff"></div></div>
+<label>Detail colour</label><input id="accentColor" type="color" value="#f5f7fb">
+<label>Filament slots</label><select id="slots"><option>4 colours · AMS</option><option>2 colours</option><option>8 colours · AMS 2 Pro</option><option>Single colour</option></select>
+<div class="small">Colour controls update the preview. Filament assignment is a planning aid in this prototype.</div>
+</section>
+</aside>
+<div class="workspace">
+<div class="toolbar"><strong>3D Preview</strong><span>Drag to rotate · Scroll to zoom</span><div style="margin-left:auto"><button id="viewReset">Reset view</button></div></div>
+<div class="viewport"><canvas id="view"></canvas><div class="status" id="status">● Ready · Preview mode</div><div class="hud">Dimensions in millimetres · Interactive concept preview<br>STL export is a concept mesh; validate before printing</div></div>
+<footer><span>Clicker Designer · local browser session</span><span id="dimensions">38 × 38 × 8 mm</span></footer>
+</div>
+<aside class="right">
+<section><h2>04 · Additional geometry</h2>
+<label class="check"><input id="loop" type="checkbox"> Add keychain loop</label>
+<div class="grid2"><div><label>Loop diameter</label><input id="loopDia" type="number" value="6" min="3" max="15"></div><div><label>Loop position °</label><input id="loopPos" type="number" value="90" min="0" max="360"></div></div>
+<label class="check"><input id="stand" type="checkbox"> Stand / plate mode</label>
+<label class="check"><input id="split" type="checkbox"> Split body and cap for printing</label>
+</section>
+<section><h2>05 · Letter blocks</h2>
+<label>Layout</label><select id="layout"><option>Single key</option><option>Row</option><option>Grid</option><option>WASD</option><option>Arrow cluster</option></select>
+<label>Block text</label><input id="blockText" type="text" value="WASD">
+<label>Wall texture</label><select id="texture"><option>Smooth</option><option>Ribbed</option><option>Beveled</option><option>Dots</option><option>Knurl</option></select>
+<button id="applyBlocks" style="width:100%;margin-top:8px">Apply block layout</button>
+</section>
+<section><h2>06 · Import 3D model</h2>
+<label class="filebtn" for="fileModel">Import STL / 3MF / OBJ</label><input id="fileModel" type="file" accept=".stl,.3mf,.obj">
+<div class="small" id="modelName">No model loaded</div>
+<div class="notice">Model cutting and conversion are reserved for the next geometry-engine stage. Imported files are not modified in this build.</div>
+</section>
+<section><h2>07 · Export & checks</h2>
+<button id="exportStl2" class="primary" style="width:100%">Download preview STL</button>
+<button id="saveSettings" style="width:100%;margin-top:7px">Save settings JSON</button>
+<button id="loadSettings" style="width:100%;margin-top:7px">Load settings JSON</button>
+<input id="settingsFile" type="file" accept=".json" hidden>
+<div class="notice">STL export is a single-colour preview mesh. Native multi-part 3MF, true switch-pocket CSG, image tracing and model splitting are not yet implemented.</div>
+</section>
+</aside>
+</main>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+import {STLExporter} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/exporters/STLExporter.js';
+const $=id=>document.getElementById(id);
+const canvas=$('view');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.setSize(canvas.clientWidth,canvas.clientHeight,false); renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene(); const camera=new THREE.PerspectiveCamera(35,1,.1,500); camera.position.set(58,48,68);
+const controls=new OrbitControls(camera,renderer.domElement); controls.enableDamping=true; controls.target.set(0,3,0);
+scene.add(new THREE.HemisphereLight(0xffffff,0x566070,2)); const key=new THREE.DirectionalLight(0xffffff,2.5);key.position.set(30,60,40);scene.add(key);
+const grid=new THREE.GridHelper(120,24,0x475366,0x303947);grid.position.y=-.15;scene.add(grid);
+let model=new THREE.Group();scene.add(model);let selectedIcon='★',uploadedImage=null,svgText='';
+const iconSet=[['★','Star'],['♥','Heart'],['⚡','Bolt'],['☾','Moon'],['☀','Sun'],['♫','Music'],['☻','Smile'],['◆','Diamond'],['♟','Chess'],['✿','Flower'],['☕','Coffee'],['☁','Cloud'],['♛','Crown'],['❄','Snow'],['✈','Plane'],['⚽','Ball'],['🐾','Paw'],['∞','Infinity'],['☘','Leaf'],['✦','Spark']];
+function shapeGeometry(w,d,kind,depth){let s=new THREE.Shape(),x=w/2,y=d/2;
+if(kind==='round'||kind==='pill'){s.absellipse(0,0,x,y,0,Math.PI*2,false,0)}
+else if(kind==='hex'||kind==='oct'){let n=kind==='hex'?6:8;for(let i=0;i<n;i++){let a=i*2*Math.PI/n-Math.PI/2,px=Math.cos(a)*x,py=Math.sin(a)*y;i?s.lineTo(px,py):s.moveTo(px,py)}s.closePath()}
+else if(kind==='rounded'){let r=Math.min(w,d)*.17;s.moveTo(-x+r,-y);s.lineTo(x-r,-y);s.quadraticCurveTo(x,-y,x,-y+r);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+r);s.quadraticCurveTo(-x,-y,-x+r,-y)}
+else{s.moveTo(-x,-y);s.lineTo(x,-y);s.lineTo(x,y);s.lineTo(-x,y);s.closePath()}
+return new THREE.ExtrudeGeometry(s,{depth,bevelEnabled:true,bevelSegments:2,steps:1,bevelSize:Math.min(.35,depth*.08),bevelThickness:Math.min(.25,depth*.06),curveSegments:48});}
+function textMesh(txt,size,font,bold,color,z){if(!txt)return null;let cvs=document.createElement('canvas'),ctx=cvs.getContext('2d');cvs.width=1024;cvs.height=256;ctx.clearRect(0,0,1024,256);ctx.fillStyle='#fff';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font=`${bold?'bold':'normal'} ${Math.round(size*7)}px "${font}"`;ctx.fillText(txt,512,128,980);let data=ctx.getImageData(0,0,1024,256),pts=[];for(let yy=0;yy<256;yy+=3)for(let xx=0;xx<1024;xx+=3){let i=(yy*1024+xx)*4;if(data.data[i+3]>100)pts.push([(xx/1024-.5)*30,(.5-yy/256)*7])}
+let geo=new THREE.BufferGeometry();let arr=[];for(let p of pts){arr.push(p[0]-.08,p[1]-.08,z,p[0]+.08,p[1]-.08,z,p[0],p[1]+.08,z)}geo.setAttribute('position',new THREE.Float32BufferAttribute(arr,3));geo.computeVertexNormals();return new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,side:THREE.DoubleSide}));}
+function rebuild(){
+while(model.children.length){let c=model.children.pop();c.geometry?.dispose()}
+let w=+ $('width').value||38,d=+$('depth').value||38,bh=+$('bodyH').value||6,ch=+$('capH').value||2;
+let kind=$('shape').value,bodyMat=new THREE.MeshStandardMaterial({color:$('bodyColor').value,roughness:.62}),capMat=new THREE.MeshStandardMaterial({color:$('capColor').value,roughness:.4});
+let body=new THREE.Mesh(shapeGeometry(w,d,kind,bh),bodyMat);body.position.z=0;body.rotation.x=Math.PI/2;body.position.y=0;model.add(body);
+let cap=new THREE.Mesh(shapeGeometry(w*.94,d*.94,kind,ch),capMat);cap.rotation.x=Math.PI/2;cap.position.y=bh;model.add(cap);
+let switchBox=new THREE.Mesh(new THREE.BoxGeometry(14,14,3),new THREE.MeshStandardMaterial({color:0x15191f}));switchBox.position.set(0,bh*.48,-.4);model.add(switchBox);
+let stem=new THREE.Mesh(new THREE.BoxGeometry(5,5,2),new THREE.MeshStandardMaterial({color:0x888e99}));stem.position.set(0,bh*.48,1.5);model.add(stem);
+let detail=null,txt=$('designText').value;
+if($('tab-icons').hidden===false)txt=selectedIcon;
+if(uploadedImage){let tex=new THREE.CanvasTexture(uploadedImage);let plane=new THREE.Mesh(new THREE.PlaneGeometry(w*.55,d*.42),new THREE.MeshBasicMaterial({map:tex,transparent:true}));plane.position.set(0,bh+ch+.03,0);model.add(plane)}
+else if(txt){detail=textMesh(txt, +$('textSize').value,$('font').value,$('bold').checked,$('detailColor').value,bh+ch+.08);if(detail){detail.rotation.x=-Math.PI/2;detail.position.y=bh+ch+.08;model.add(detail)}}
+if($('loop').checked){let angle=(+$('loopPos').value||90)*Math.PI/180,rad=Math.min(w,d)*.46;let tor=new THREE.Mesh(new THREE.TorusGeometry(+$('loopDia').value||6,1.2,12,40),new THREE.MeshStandardMaterial({color:$('bodyColor').value}));tor.position.set(Math.cos(angle)*rad,bh*.5,Math.sin(angle)*rad);tor.rotation.x=Math.PI/2;model.add(tor)}
+if($('stand').checked){let plate=new THREE.Mesh(new THREE.BoxGeometry(w*1.15,2,d*.7),bodyMat);plate.position.set(0,-1,0);model.add(plate)}
+$('dimensions').textContent=`${w} × ${d} × ${bh+ch} mm`;
+$('status').textContent=$('fitTest').checked?'● Fit-test preview mode':'● Ready · Preview mode';
+}
+function resize(){let w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}window.addEventListener('resize',resize);
+function animate(){requestAnimationFrame(animate);controls.update();renderer.render(scene,camera)}resize();rebuild();animate();
+const watch=['shape','width','depth','bodyH','capH','chamfer','switch','clearance','stem','fitTest','designText','font','textSize','bold','imageScale','topColor','detailColor','raise','bodyColor','capColor','accentColor','slots','loop','loopDia','loopPos','stand','split','layout','texture','blockText'];
+watch.forEach(id=>$(id).addEventListener('input',()=>{if(id==='chamfer')$('chamferVal').textContent=$(id).value;if(id==='raise')$('raiseVal').textContent=$(id).value;if(id==='textSize')$('textSizeVal').textContent=$(id).value;rebuild()}));
+document.querySelectorAll('[data-tab]').forEach(btn=>btn.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b===btn));['text','image','icons','svg'].forEach(t=>$('tab-'+t).hidden=t!==btn.dataset.tab);rebuild()});
+function renderIcons(filter=''){let list=iconSet.filter(x=>(x[0]+x[1]).toLowerCase().includes(filter.toLowerCase()));$('icons').innerHTML=list.map(x=>`<div class="asset" data-icon="${x[0]}">${x[0]}<small>${x[1]}</small></div>`).join('');document.querySelectorAll('.asset').forEach(el=>el.onclick=()=>{selectedIcon=el.dataset.icon;document.querySelector('[data-tab="icons"]').click();rebuild()})}renderIcons();$('iconSearch').oninput=e=>renderIcons(e.target.value);
+$('fileImage').onchange=e=>{let f=e.target.files[0];if(!f)return;let im=new Image();im.onload=()=>{uploadedImage=im;$('imageName').textContent=f.name;document.querySelector('[data-tab="image"]').click();rebuild()};im.src=URL.createObjectURL(f)};
+$('fileSvg').onchange=e=>{let f=e.target.files[0];if(f){svgText='';$('svgName').textContent=f.name+' selected (vector preview import pending)';$('status').textContent='● SVG selected · preview conversion pending'}};
+$('fileModel').onchange=e=>{let f=e.target.files[0];if(f)$('modelName').textContent=f.name+' selected · parsing not enabled in this build'};
+$('viewReset').onclick=()=>{camera.position.set(58,48,68);controls.target.set(0,3,0);controls.update()};
+function exportSTL(){const exporter=new STLExporter();let stl=exporter.parse(model,{binary:true});let blob=new Blob([stl],{type:'application/octet-stream'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='clicker-preview.stl';a.click();URL.revokeObjectURL(a.href)}
+$('exportStl').onclick=$('exportStl2').onclick=exportSTL;
+$('reset').onclick=()=>location.reload();
+$('applyBlocks').onclick=()=>{$('designText').value=$('blockText').value||'KEY';$('layout').value==='Single key'?null:$('status').textContent='● Letter-block layout noted · simplified preview';rebuild()};
+$('saveSettings').onclick=()=>{let o={};watch.forEach(id=>{let e=$(id);o[id]=e.type==='checkbox'?e.checked:e.value});let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:'application/json'}));a.download='clicker-settings.json';a.click()};
+$('loadSettings').onclick=()=>$('settingsFile').click();
+$('settingsFile').onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result);Object.entries(o).forEach(([k,v])=>{if($(k))$(k).type==='checkbox'?$(k).checked=v:$(k).value=v});rebuild()}catch(err){alert('Invalid settings file')}};r.readAsText(f)};
+</script>
+</body></html>

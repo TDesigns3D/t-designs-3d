@@ -1,18 +1,14 @@
-# T Designs 3D website package
+# T Designs 3D website
 
-This static website starter is designed for GitHub Pages and uses your supplied company logo.
+A static GitHub Pages website for T Designs 3D.
 
-## Files
-- `index.html` — homepage, navigation, featured models and searchable Models catalogue.
-- `clicker-designer.html` — clicker model destination page (the existing interactive editor is included if it was available when packaging).
-- `assets/` — your company logo.
-- `GITHUB-SETUP-GUIDE.md` — detailed publishing instructions.
+## Included
+- `index.html` — branded homepage and model catalogue.
+- `clicker-designer.html` — interactive browser-based clicker concept designer with shape, dimensions, text, icon, colour, image selection, 3D preview, settings save/load and STL concept export.
+- `assets/` — company logo.
+- `GITHUB-SETUP-GUIDE.md` — publishing instructions.
 
-## Preview
-Extract the ZIP and open `index.html` in a modern browser. Keep the `assets` folder beside `index.html`.
+## Important prototype limitations
+The clicker designer is an early-stage concept tool. The exported STL is a simplified preview mesh, not a validated functional clicker design. It does not yet implement a correctly engineered Cherry MX socket, reliable tolerances, full text/image embossing, multi-part colour-separated export, or native 3MF. Imported SVG and 3D files are not converted in this build. Test and inspect any exported mesh in a slicer before printing or selling it.
 
-## Adding models
-Create a new HTML generator file, then add a catalogue card in `index.html` linking to that file. Upload both files to the same GitHub repository.
-
-## Production caution
-Treat model generators as prototypes until dimensions, tolerances, switch fit, material choices and exported files have been validated. A preview mesh is not automatically production-ready geometry.
+The 3D preview uses Three.js from a public CDN, so the designer requires an internet connection when opened.
